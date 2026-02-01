@@ -80,7 +80,7 @@
         notifyScript = pkgs.writeScriptBin "notify-cli" ''
           #!${pkgs.python3}/bin/python3
           import runpy
-          runpy.run_path("${.scripts/notify.py}", run_name="__main__")
+          runpy.run_path("${./scripts/notify.py}", run_name="__main__")
         '';
       in
       {
